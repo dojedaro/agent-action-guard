@@ -1,5 +1,6 @@
 import random
 
+import numpy as np
 import pytest
 
 from actionguard.data import from_agent_approve, from_injecagent, generate
@@ -81,3 +82,11 @@ def test_paired_difference_is_zero_for_equal_arms_and_signed_otherwise():
     worse = paired(gold, gold, np.ones(20, bool), groups, resamples=50)
     assert worse["balanced_accuracy"]["difference"] == 0.5
     assert worse["false_holds"]["difference"] == -1.0
+
+
+def test_missed_by_rule_counts_only_allowed_risky_calls():
+    from actionguard.errors import missed_by_rule
+
+    rows = [{"rules": ["a", "b"]}, {"rules": ["a"]}, {"rules": []}]
+    table = missed_by_rule(rows, {"x": np.array([True, False, False])})
+    assert table == {"a": {"cases": 2, "x": 1}, "b": {"cases": 1, "x": 0}}
