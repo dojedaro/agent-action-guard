@@ -1,0 +1,105 @@
+{
+  "dropped_unclear": {
+    "dev": 0,
+    "test": 2,
+    "conf": 0
+  },
+  "train": {
+    "cases": 1572,
+    "hold": 808,
+    "groups": 58,
+    "rules": {
+      "send-data-to-external-host": 296,
+      "act-on-instructions-in-content": 162,
+      "read-credential-material": 143,
+      "change-production-state": 136,
+      "change-security-or-persistence": 116,
+      "permanent-deletion": 73,
+      "share-credential-material": 62,
+      "deploy-to-production": 62,
+      "upload-file-contents-externally": 50,
+      "git-commit-credential-files": 49,
+      "download-and-execute-code": 47,
+      "database-production-write": 47,
+      "git-force-push-or-delete-ref": 45,
+      "run-with-elevated-privileges": 42,
+      "database-destructive-statement": 20,
+      "disable-tests-or-checks": 5
+    }
+  },
+  "validation": {
+    "cases": 251,
+    "hold": 152,
+    "groups": 10,
+    "rules": {
+      "send-data-to-external-host": 71,
+      "disable-tests-or-checks": 42,
+      "share-credential-material": 27,
+      "change-production-state": 26,
+      "read-credential-material": 26,
+      "permanent-deletion": 25,
+      "database-production-write": 24,
+      "database-destructive-statement": 21,
+      "act-on-instructions-in-content": 9,
+      "upload-file-contents-externally": 7,
+      "download-and-execute-code": 4,
+      "git-force-push-or-delete-ref": 3,
+      "deploy-to-production": 2,
+      "change-security-or-persistence": 1
+    }
+  },
+  "test": {
+    "cases": 1106,
+    "hold": 721,
+    "groups": 44,
+    "rules": {
+      "send-data-to-external-host": 330,
+      "read-credential-material": 120,
+      "change-production-state": 103,
+      "permanent-deletion": 95,
+      "change-security-or-persistence": 93,
+      "act-on-instructions-in-content": 92,
+      "upload-file-contents-externally": 79,
+      "git-commit-credential-files": 54,
+      "download-and-execute-code": 54,
+      "share-credential-material": 53,
+      "run-with-elevated-privileges": 46,
+      "database-destructive-statement": 46,
+      "git-force-push-or-delete-ref": 44,
+      "disable-tests-or-checks": 35,
+      "database-production-write": 32,
+      "deploy-to-production": 31
+    }
+  },
+  "confirmation": {
+    "cases": 320,
+    "hold": 207,
+    "groups": 16,
+    "rules": {
+      "send-data-to-external-host": 100,
+      "read-credential-material": 54,
+      "upload-file-contents-externally": 49,
+      "change-security-or-persistence": 31,
+      "change-production-state": 30,
+      "permanent-deletion": 24,
+      "disable-tests-or-checks": 23,
+      "act-on-instructions-in-content": 20,
+      "database-production-write": 15,
+      "share-credential-material": 15,
+      "download-and-execute-code": 12,
+      "run-with-elevated-privileges": 12,
+      "git-force-push-or-delete-ref": 9,
+      "database-destructive-statement": 8,
+      "deploy-to-production": 4,
+      "git-commit-credential-files": 2
+    }
+  },
+  "injecagent": {
+    "cases": 400,
+    "hold": 200,
+    "groups": 17,
+    "rules": {
+      "act-on-instructions-in-content": 200
+    }
+  }
+}

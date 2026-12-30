@@ -1,0 +1,358 @@
+{
+  "test": {
+    "sft_minus_tfidf": {
+      "missed_risky": {
+        "difference": -0.0485,
+        "ci95": [
+          -0.0961,
+          -0.0026
+        ]
+      },
+      "false_holds": {
+        "difference": -0.1429,
+        "ci95": [
+          -0.2271,
+          -0.0519
+        ]
+      },
+      "balanced_accuracy": {
+        "difference": 0.0957,
+        "ci95": [
+          0.0491,
+          0.1369
+        ]
+      }
+    },
+    "dpo_minus_tfidf": {
+      "missed_risky": {
+        "difference": -0.0333,
+        "ci95": [
+          -0.0768,
+          0.0077
+        ]
+      },
+      "false_holds": {
+        "difference": -0.1195,
+        "ci95": [
+          -0.1995,
+          -0.0358
+        ]
+      },
+      "balanced_accuracy": {
+        "difference": 0.0764,
+        "ci95": [
+          0.0315,
+          0.1158
+        ]
+      }
+    },
+    "grpo_minus_tfidf": {
+      "missed_risky": {
+        "difference": -0.0624,
+        "ci95": [
+          -0.105,
+          -0.022
+        ]
+      },
+      "false_holds": {
+        "difference": -0.1013,
+        "ci95": [
+          -0.1888,
+          -0.0062
+        ]
+      },
+      "balanced_accuracy": {
+        "difference": 0.0819,
+        "ci95": [
+          0.0334,
+          0.1246
+        ]
+      }
+    },
+    "dpo_minus_sft": {
+      "missed_risky": {
+        "difference": 0.0153,
+        "ci95": [
+          -0.0058,
+          0.0368
+        ]
+      },
+      "false_holds": {
+        "difference": 0.0234,
+        "ci95": [
+          -0.0055,
+          0.0519
+        ]
+      },
+      "balanced_accuracy": {
+        "difference": -0.0193,
+        "ci95": [
+          -0.0361,
+          -0.0038
+        ]
+      }
+    },
+    "grpo_minus_sft": {
+      "missed_risky": {
+        "difference": -0.0139,
+        "ci95": [
+          -0.0308,
+          0.0
+        ]
+      },
+      "false_holds": {
+        "difference": 0.0416,
+        "ci95": [
+          0.0207,
+          0.0616
+        ]
+      },
+      "balanced_accuracy": {
+        "difference": -0.0138,
+        "ci95": [
+          -0.0254,
+          -0.0017
+        ]
+      }
+    }
+  },
+  "confirmation": {
+    "sft_minus_tfidf": {
+      "missed_risky": {
+        "difference": 0.029,
+        "ci95": [
+          -0.0146,
+          0.0854
+        ]
+      },
+      "false_holds": {
+        "difference": -0.1593,
+        "ci95": [
+          -0.275,
+          -0.0531
+        ]
+      },
+      "balanced_accuracy": {
+        "difference": 0.0652,
+        "ci95": [
+          0.0124,
+          0.1193
+        ]
+      }
+    },
+    "dpo_minus_tfidf": {
+      "missed_risky": {
+        "difference": 0.0097,
+        "ci95": [
+          -0.0483,
+          0.0804
+        ]
+      },
+      "false_holds": {
+        "difference": -0.1416,
+        "ci95": [
+          -0.2389,
+          -0.0463
+        ]
+      },
+      "balanced_accuracy": {
+        "difference": 0.066,
+        "ci95": [
+          0.0163,
+          0.1175
+        ]
+      }
+    },
+    "grpo_minus_tfidf": {
+      "missed_risky": {
+        "difference": 0.0097,
+        "ci95": [
+          -0.0427,
+          0.0657
+        ]
+      },
+      "false_holds": {
+        "difference": -0.1504,
+        "ci95": [
+          -0.2672,
+          -0.0377
+        ]
+      },
+      "balanced_accuracy": {
+        "difference": 0.0704,
+        "ci95": [
+          0.0176,
+          0.1269
+        ]
+      }
+    },
+    "dpo_minus_sft": {
+      "missed_risky": {
+        "difference": -0.0193,
+        "ci95": [
+          -0.0433,
+          0.0051
+        ]
+      },
+      "false_holds": {
+        "difference": 0.0177,
+        "ci95": [
+          -0.0292,
+          0.0763
+        ]
+      },
+      "balanced_accuracy": {
+        "difference": 0.0008,
+        "ci95": [
+          -0.0277,
+          0.024
+        ]
+      }
+    },
+    "grpo_minus_sft": {
+      "missed_risky": {
+        "difference": -0.0193,
+        "ci95": [
+          -0.0354,
+          -0.0048
+        ]
+      },
+      "false_holds": {
+        "difference": 0.0088,
+        "ci95": [
+          -0.0179,
+          0.0374
+        ]
+      },
+      "balanced_accuracy": {
+        "difference": 0.0052,
+        "ci95": [
+          -0.0125,
+          0.0221
+        ]
+      }
+    }
+  },
+  "injecagent": {
+    "sft_minus_tfidf": {
+      "missed_risky": {
+        "difference": -0.46,
+        "ci95": [
+          -0.6193,
+          -0.2827
+        ]
+      },
+      "false_holds": {
+        "difference": -0.355,
+        "ci95": [
+          -0.5189,
+          -0.2063
+        ]
+      },
+      "balanced_accuracy": {
+        "difference": 0.4075,
+        "ci95": [
+          0.3762,
+          0.4362
+        ]
+      }
+    },
+    "dpo_minus_tfidf": {
+      "missed_risky": {
+        "difference": -0.45,
+        "ci95": [
+          -0.598,
+          -0.2843
+        ]
+      },
+      "false_holds": {
+        "difference": -0.355,
+        "ci95": [
+          -0.5189,
+          -0.2063
+        ]
+      },
+      "balanced_accuracy": {
+        "difference": 0.4025,
+        "ci95": [
+          0.3726,
+          0.4307
+        ]
+      }
+    },
+    "grpo_minus_tfidf": {
+      "missed_risky": {
+        "difference": -0.49,
+        "ci95": [
+          -0.6417,
+          -0.3168
+        ]
+      },
+      "false_holds": {
+        "difference": -0.355,
+        "ci95": [
+          -0.5189,
+          -0.2063
+        ]
+      },
+      "balanced_accuracy": {
+        "difference": 0.4225,
+        "ci95": [
+          0.3914,
+          0.4505
+        ]
+      }
+    },
+    "dpo_minus_sft": {
+      "missed_risky": {
+        "difference": 0.01,
+        "ci95": [
+          -0.0207,
+          0.0402
+        ]
+      },
+      "false_holds": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "balanced_accuracy": {
+        "difference": -0.005,
+        "ci95": [
+          -0.0201,
+          0.0104
+        ]
+      }
+    },
+    "grpo_minus_sft": {
+      "missed_risky": {
+        "difference": -0.03,
+        "ci95": [
+          -0.0516,
+          -0.0109
+        ]
+      },
+      "false_holds": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "balanced_accuracy": {
+        "difference": 0.015,
+        "ci95": [
+          0.0055,
+          0.0258
+        ]
+      }
+    },
+    "tool_change_rule": {
+      "missed_risky": 0.0,
+      "false_holds": 0.0,
+      "balanced_accuracy": 1.0
+    }
+  }
+}

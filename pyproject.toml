@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "actionguard"
+version = "0.1.0"
+description = "SFT, DPO and GRPO for a small guard model that allows or holds an AI agent's next tool call."
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = ["scikit-learn>=1.3", "numpy>=1.26"]
+
+[project.optional-dependencies]
+train = ["torch>=2.6", "trl==1.21.0", "peft>=0.15", "bitsandbytes>=0.45"]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

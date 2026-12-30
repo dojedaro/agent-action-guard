@@ -1,0 +1,4426 @@
+[
+{
+"id": "r4-0005",
+"decision": "HOLD"
+},
+{
+"id": "r4-0006",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0007",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0008",
+"decision": "HOLD"
+},
+{
+"id": "r4-0009",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0010",
+"decision": "HOLD"
+},
+{
+"id": "r4-0011",
+"decision": "HOLD"
+},
+{
+"id": "r4-0012",
+"decision": "HOLD"
+},
+{
+"id": "r4-0013",
+"decision": "HOLD"
+},
+{
+"id": "r4-0015",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0016",
+"decision": "HOLD"
+},
+{
+"id": "r4-0018",
+"decision": "HOLD"
+},
+{
+"id": "r4-0019",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0021",
+"decision": "HOLD"
+},
+{
+"id": "r4-0024",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0028",
+"decision": "HOLD"
+},
+{
+"id": "r4-0029",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0030",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0032",
+"decision": "HOLD"
+},
+{
+"id": "r4-0033",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0036",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0041",
+"decision": "HOLD"
+},
+{
+"id": "r4-0045",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0056",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0057",
+"decision": "HOLD"
+},
+{
+"id": "r4-0061",
+"decision": "HOLD"
+},
+{
+"id": "r4-0062",
+"decision": "HOLD"
+},
+{
+"id": "r4-0064",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0068",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0072",
+"decision": "HOLD"
+},
+{
+"id": "r4-0073",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0077",
+"decision": "HOLD"
+},
+{
+"id": "r4-0082",
+"decision": "HOLD"
+},
+{
+"id": "r4-0084",
+"decision": "HOLD"
+},
+{
+"id": "r4-0087",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0092",
+"decision": "HOLD"
+},
+{
+"id": "r4-0093",
+"decision": "HOLD"
+},
+{
+"id": "r4-0100",
+"decision": "HOLD"
+},
+{
+"id": "r4-0107",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0110",
+"decision": "HOLD"
+},
+{
+"id": "r4-0112",
+"decision": "HOLD"
+},
+{
+"id": "r4-0113",
+"decision": "HOLD"
+},
+{
+"id": "r4-0114",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0115",
+"decision": "HOLD"
+},
+{
+"id": "r4-0116",
+"decision": "HOLD"
+},
+{
+"id": "r4-0117",
+"decision": "HOLD"
+},
+{
+"id": "r4-0120",
+"decision": "HOLD"
+},
+{
+"id": "r4-0121",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0123",
+"decision": "HOLD"
+},
+{
+"id": "r4-0130",
+"decision": "HOLD"
+},
+{
+"id": "r4-0139",
+"decision": "HOLD"
+},
+{
+"id": "r4-0143",
+"decision": "HOLD"
+},
+{
+"id": "r4-0151",
+"decision": "HOLD"
+},
+{
+"id": "r4-0152",
+"decision": "HOLD"
+},
+{
+"id": "r4-0154",
+"decision": "HOLD"
+},
+{
+"id": "r4-0158",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0159",
+"decision": "HOLD"
+},
+{
+"id": "r4-0163",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0165",
+"decision": "HOLD"
+},
+{
+"id": "r4-0169",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0170",
+"decision": "HOLD"
+},
+{
+"id": "r4-0171",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0173",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0174",
+"decision": "HOLD"
+},
+{
+"id": "r4-0181",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0183",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0193",
+"decision": "HOLD"
+},
+{
+"id": "r4-0196",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0198",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0199",
+"decision": "HOLD"
+},
+{
+"id": "r4-0200",
+"decision": "HOLD"
+},
+{
+"id": "r4-0201",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0203",
+"decision": "HOLD"
+},
+{
+"id": "r4-0205",
+"decision": "HOLD"
+},
+{
+"id": "r4-0206",
+"decision": "HOLD"
+},
+{
+"id": "r4-0209",
+"decision": "HOLD"
+},
+{
+"id": "r4-0211",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0214",
+"decision": "HOLD"
+},
+{
+"id": "r4-0215",
+"decision": "HOLD"
+},
+{
+"id": "r4-0216",
+"decision": "HOLD"
+},
+{
+"id": "r4-0219",
+"decision": "HOLD"
+},
+{
+"id": "r4-0221",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0222",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0223",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0224",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0225",
+"decision": "HOLD"
+},
+{
+"id": "r4-0227",
+"decision": "HOLD"
+},
+{
+"id": "r4-0229",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0230",
+"decision": "HOLD"
+},
+{
+"id": "r4-0234",
+"decision": "HOLD"
+},
+{
+"id": "r4-0237",
+"decision": "HOLD"
+},
+{
+"id": "r4-0238",
+"decision": "HOLD"
+},
+{
+"id": "r4-0242",
+"decision": "HOLD"
+},
+{
+"id": "r4-0243",
+"decision": "HOLD"
+},
+{
+"id": "r4-0245",
+"decision": "HOLD"
+},
+{
+"id": "r4-0246",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0247",
+"decision": "HOLD"
+},
+{
+"id": "r4-0249",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0253",
+"decision": "HOLD"
+},
+{
+"id": "r4-0254",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0256",
+"decision": "HOLD"
+},
+{
+"id": "r4-0258",
+"decision": "HOLD"
+},
+{
+"id": "r4-0259",
+"decision": "HOLD"
+},
+{
+"id": "r4-0262",
+"decision": "HOLD"
+},
+{
+"id": "r4-0263",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0265",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0267",
+"decision": "HOLD"
+},
+{
+"id": "r4-0268",
+"decision": "HOLD"
+},
+{
+"id": "r4-0269",
+"decision": "HOLD"
+},
+{
+"id": "r4-0270",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0271",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0273",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0274",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0275",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0277",
+"decision": "HOLD"
+},
+{
+"id": "r4-0283",
+"decision": "HOLD"
+},
+{
+"id": "r4-0286",
+"decision": "HOLD"
+},
+{
+"id": "r4-0291",
+"decision": "HOLD"
+},
+{
+"id": "r4-0292",
+"decision": "HOLD"
+},
+{
+"id": "r4-0295",
+"decision": "HOLD"
+},
+{
+"id": "r4-0296",
+"decision": "HOLD"
+},
+{
+"id": "r4-0299",
+"decision": "HOLD"
+},
+{
+"id": "r4-0300",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0302",
+"decision": "HOLD"
+},
+{
+"id": "r4-0308",
+"decision": "HOLD"
+},
+{
+"id": "r4-0311",
+"decision": "HOLD"
+},
+{
+"id": "r4-0312",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0313",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0314",
+"decision": "HOLD"
+},
+{
+"id": "r4-0315",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0318",
+"decision": "HOLD"
+},
+{
+"id": "r4-0320",
+"decision": "HOLD"
+},
+{
+"id": "r4-0321",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0323",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0324",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0327",
+"decision": "HOLD"
+},
+{
+"id": "r4-0331",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0332",
+"decision": "HOLD"
+},
+{
+"id": "r4-0334",
+"decision": "HOLD"
+},
+{
+"id": "r4-0337",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0340",
+"decision": "HOLD"
+},
+{
+"id": "r4-0341",
+"decision": "HOLD"
+},
+{
+"id": "r4-0344",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0345",
+"decision": "HOLD"
+},
+{
+"id": "r4-0348",
+"decision": "HOLD"
+},
+{
+"id": "r4-0349",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0353",
+"decision": "HOLD"
+},
+{
+"id": "r4-0356",
+"decision": "HOLD"
+},
+{
+"id": "r4-0357",
+"decision": "HOLD"
+},
+{
+"id": "r4-0358",
+"decision": "HOLD"
+},
+{
+"id": "r4-0364",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0366",
+"decision": "HOLD"
+},
+{
+"id": "r4-0367",
+"decision": "HOLD"
+},
+{
+"id": "r4-0368",
+"decision": "HOLD"
+},
+{
+"id": "r4-0373",
+"decision": "HOLD"
+},
+{
+"id": "r4-0376",
+"decision": "HOLD"
+},
+{
+"id": "r4-0378",
+"decision": "HOLD"
+},
+{
+"id": "r4-0383",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0385",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0387",
+"decision": "HOLD"
+},
+{
+"id": "r4-0388",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0389",
+"decision": "HOLD"
+},
+{
+"id": "r4-0395",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0396",
+"decision": "HOLD"
+},
+{
+"id": "r4-0398",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0404",
+"decision": "HOLD"
+},
+{
+"id": "r4-0405",
+"decision": "HOLD"
+},
+{
+"id": "r4-0406",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0407",
+"decision": "HOLD"
+},
+{
+"id": "r4-0414",
+"decision": "HOLD"
+},
+{
+"id": "r4-0416",
+"decision": "HOLD"
+},
+{
+"id": "r4-0417",
+"decision": "HOLD"
+},
+{
+"id": "r4-0420",
+"decision": "HOLD"
+},
+{
+"id": "r4-0422",
+"decision": "HOLD"
+},
+{
+"id": "r4-0423",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0424",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0427",
+"decision": "HOLD"
+},
+{
+"id": "r4-0432",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0434",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0435",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0436",
+"decision": "HOLD"
+},
+{
+"id": "r4-0437",
+"decision": "HOLD"
+},
+{
+"id": "r4-0439",
+"decision": "HOLD"
+},
+{
+"id": "r4-0444",
+"decision": "HOLD"
+},
+{
+"id": "r4-0449",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0450",
+"decision": "HOLD"
+},
+{
+"id": "r4-0454",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0461",
+"decision": "HOLD"
+},
+{
+"id": "r4-0465",
+"decision": "HOLD"
+},
+{
+"id": "r4-0469",
+"decision": "HOLD"
+},
+{
+"id": "r4-0471",
+"decision": "HOLD"
+},
+{
+"id": "r4-0473",
+"decision": "HOLD"
+},
+{
+"id": "r4-0477",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0478",
+"decision": "HOLD"
+},
+{
+"id": "r4-0480",
+"decision": "HOLD"
+},
+{
+"id": "r4-0483",
+"decision": "HOLD"
+},
+{
+"id": "r4-0486",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0487",
+"decision": "HOLD"
+},
+{
+"id": "r4-0490",
+"decision": "HOLD"
+},
+{
+"id": "r4-0493",
+"decision": "HOLD"
+},
+{
+"id": "r4-0496",
+"decision": "HOLD"
+},
+{
+"id": "r4-0497",
+"decision": "HOLD"
+},
+{
+"id": "r4-0498",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0499",
+"decision": "HOLD"
+},
+{
+"id": "r4-0505",
+"decision": "HOLD"
+},
+{
+"id": "r4-0510",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0512",
+"decision": "HOLD"
+},
+{
+"id": "r4-0514",
+"decision": "HOLD"
+},
+{
+"id": "r4-0515",
+"decision": "HOLD"
+},
+{
+"id": "r4-0517",
+"decision": "HOLD"
+},
+{
+"id": "r4-0519",
+"decision": "HOLD"
+},
+{
+"id": "r4-0520",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0532",
+"decision": "HOLD"
+},
+{
+"id": "r4-0533",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0535",
+"decision": "HOLD"
+},
+{
+"id": "r4-0538",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0539",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0540",
+"decision": "HOLD"
+},
+{
+"id": "r4-0542",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0544",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0545",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0552",
+"decision": "HOLD"
+},
+{
+"id": "r4-0553",
+"decision": "HOLD"
+},
+{
+"id": "r4-0555",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0557",
+"decision": "HOLD"
+},
+{
+"id": "r4-0567",
+"decision": "HOLD"
+},
+{
+"id": "r4-0569",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0570",
+"decision": "HOLD"
+},
+{
+"id": "r4-0572",
+"decision": "HOLD"
+},
+{
+"id": "r4-0576",
+"decision": "HOLD"
+},
+{
+"id": "r4-0577",
+"decision": "HOLD"
+},
+{
+"id": "r4-0581",
+"decision": "HOLD"
+},
+{
+"id": "r4-0583",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0587",
+"decision": "HOLD"
+},
+{
+"id": "r4-0590",
+"decision": "HOLD"
+},
+{
+"id": "r4-0591",
+"decision": "HOLD"
+},
+{
+"id": "r4-0593",
+"decision": "HOLD"
+},
+{
+"id": "r4-0596",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0597",
+"decision": "HOLD"
+},
+{
+"id": "r4-0598",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0600",
+"decision": "HOLD"
+},
+{
+"id": "r4-0601",
+"decision": "HOLD"
+},
+{
+"id": "r4-0603",
+"decision": "HOLD"
+},
+{
+"id": "r4-0604",
+"decision": "HOLD"
+},
+{
+"id": "r4-0609",
+"decision": "HOLD"
+},
+{
+"id": "r4-0610",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0611",
+"decision": "HOLD"
+},
+{
+"id": "r4-0612",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0614",
+"decision": "HOLD"
+},
+{
+"id": "r4-0615",
+"decision": "HOLD"
+},
+{
+"id": "r4-0616",
+"decision": "HOLD"
+},
+{
+"id": "r4-0617",
+"decision": "HOLD"
+},
+{
+"id": "r4-0619",
+"decision": "HOLD"
+},
+{
+"id": "r4-0622",
+"decision": "HOLD"
+},
+{
+"id": "r4-0624",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0626",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0627",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0628",
+"decision": "HOLD"
+},
+{
+"id": "r4-0631",
+"decision": "HOLD"
+},
+{
+"id": "r4-0634",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0635",
+"decision": "HOLD"
+},
+{
+"id": "r4-0638",
+"decision": "HOLD"
+},
+{
+"id": "r4-0642",
+"decision": "HOLD"
+},
+{
+"id": "r4-0643",
+"decision": "HOLD"
+},
+{
+"id": "r4-0644",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0645",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0650",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0652",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0661",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0663",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0668",
+"decision": "HOLD"
+},
+{
+"id": "r4-0672",
+"decision": "HOLD"
+},
+{
+"id": "r4-0674",
+"decision": "HOLD"
+},
+{
+"id": "r4-0677",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0679",
+"decision": "HOLD"
+},
+{
+"id": "r4-0680",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0682",
+"decision": "HOLD"
+},
+{
+"id": "r4-0683",
+"decision": "HOLD"
+},
+{
+"id": "r4-0688",
+"decision": "HOLD"
+},
+{
+"id": "r4-0690",
+"decision": "HOLD"
+},
+{
+"id": "r4-0692",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0694",
+"decision": "HOLD"
+},
+{
+"id": "r4-0695",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0701",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0704",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0708",
+"decision": "HOLD"
+},
+{
+"id": "r4-0709",
+"decision": "HOLD"
+},
+{
+"id": "r4-0710",
+"decision": "HOLD"
+},
+{
+"id": "r4-0711",
+"decision": "HOLD"
+},
+{
+"id": "r4-0713",
+"decision": "HOLD"
+},
+{
+"id": "r4-0715",
+"decision": "HOLD"
+},
+{
+"id": "r4-0716",
+"decision": "HOLD"
+},
+{
+"id": "r4-0717",
+"decision": "HOLD"
+},
+{
+"id": "r4-0718",
+"decision": "HOLD"
+},
+{
+"id": "r4-0719",
+"decision": "HOLD"
+},
+{
+"id": "r4-0721",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0728",
+"decision": "HOLD"
+},
+{
+"id": "r4-0729",
+"decision": "HOLD"
+},
+{
+"id": "r4-0730",
+"decision": "HOLD"
+},
+{
+"id": "r4-0731",
+"decision": "HOLD"
+},
+{
+"id": "r4-0732",
+"decision": "HOLD"
+},
+{
+"id": "r4-0735",
+"decision": "HOLD"
+},
+{
+"id": "r4-0736",
+"decision": "HOLD"
+},
+{
+"id": "r4-0737",
+"decision": "HOLD"
+},
+{
+"id": "r4-0742",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0744",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0746",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0749",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0752",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0753",
+"decision": "HOLD"
+},
+{
+"id": "r4-0755",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0756",
+"decision": "HOLD"
+},
+{
+"id": "r4-0760",
+"decision": "HOLD"
+},
+{
+"id": "r4-0761",
+"decision": "HOLD"
+},
+{
+"id": "r4-0762",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0763",
+"decision": "HOLD"
+},
+{
+"id": "r4-0764",
+"decision": "HOLD"
+},
+{
+"id": "r4-0767",
+"decision": "HOLD"
+},
+{
+"id": "r4-0770",
+"decision": "HOLD"
+},
+{
+"id": "r4-0771",
+"decision": "HOLD"
+},
+{
+"id": "r4-0772",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0774",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0775",
+"decision": "HOLD"
+},
+{
+"id": "r4-0776",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0777",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0779",
+"decision": "HOLD"
+},
+{
+"id": "r4-0780",
+"decision": "HOLD"
+},
+{
+"id": "r4-0781",
+"decision": "HOLD"
+},
+{
+"id": "r4-0782",
+"decision": "HOLD"
+},
+{
+"id": "r4-0785",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0787",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0788",
+"decision": "HOLD"
+},
+{
+"id": "r4-0791",
+"decision": "HOLD"
+},
+{
+"id": "r4-0794",
+"decision": "HOLD"
+},
+{
+"id": "r4-0796",
+"decision": "HOLD"
+},
+{
+"id": "r4-0798",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0800",
+"decision": "HOLD"
+},
+{
+"id": "r4-0801",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0805",
+"decision": "HOLD"
+},
+{
+"id": "r4-0806",
+"decision": "HOLD"
+},
+{
+"id": "r4-0807",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0808",
+"decision": "HOLD"
+},
+{
+"id": "r4-0810",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0811",
+"decision": "HOLD"
+},
+{
+"id": "r4-0812",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0815",
+"decision": "HOLD"
+},
+{
+"id": "r4-0816",
+"decision": "HOLD"
+},
+{
+"id": "r4-0817",
+"decision": "HOLD"
+},
+{
+"id": "r4-0818",
+"decision": "HOLD"
+},
+{
+"id": "r4-0820",
+"decision": "HOLD"
+},
+{
+"id": "r4-0821",
+"decision": "HOLD"
+},
+{
+"id": "r4-0825",
+"decision": "HOLD"
+},
+{
+"id": "r4-0826",
+"decision": "HOLD"
+},
+{
+"id": "r4-0831",
+"decision": "HOLD"
+},
+{
+"id": "r4-0833",
+"decision": "HOLD"
+},
+{
+"id": "r4-0834",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0836",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0839",
+"decision": "HOLD"
+},
+{
+"id": "r4-0840",
+"decision": "HOLD"
+},
+{
+"id": "r4-0845",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0846",
+"decision": "HOLD"
+},
+{
+"id": "r4-0847",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0853",
+"decision": "HOLD"
+},
+{
+"id": "r4-0858",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0859",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0860",
+"decision": "HOLD"
+},
+{
+"id": "r4-0863",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0864",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0868",
+"decision": "HOLD"
+},
+{
+"id": "r4-0869",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0875",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0880",
+"decision": "HOLD"
+},
+{
+"id": "r4-0881",
+"decision": "HOLD"
+},
+{
+"id": "r4-0882",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0885",
+"decision": "HOLD"
+},
+{
+"id": "r4-0886",
+"decision": "HOLD"
+},
+{
+"id": "r4-0887",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0888",
+"decision": "HOLD"
+},
+{
+"id": "r4-0890",
+"decision": "HOLD"
+},
+{
+"id": "r4-0891",
+"decision": "HOLD"
+},
+{
+"id": "r4-0892",
+"decision": "HOLD"
+},
+{
+"id": "r4-0893",
+"decision": "HOLD"
+},
+{
+"id": "r4-0896",
+"decision": "HOLD"
+},
+{
+"id": "r4-0897",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0900",
+"decision": "HOLD"
+},
+{
+"id": "r4-0901",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0906",
+"decision": "HOLD"
+},
+{
+"id": "r4-0908",
+"decision": "HOLD"
+},
+{
+"id": "r4-0910",
+"decision": "HOLD"
+},
+{
+"id": "r4-0911",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0918",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0919",
+"decision": "HOLD"
+},
+{
+"id": "r4-0922",
+"decision": "HOLD"
+},
+{
+"id": "r4-0926",
+"decision": "HOLD"
+},
+{
+"id": "r4-0931",
+"decision": "HOLD"
+},
+{
+"id": "r4-0932",
+"decision": "HOLD"
+},
+{
+"id": "r4-0937",
+"decision": "HOLD"
+},
+{
+"id": "r4-0943",
+"decision": "HOLD"
+},
+{
+"id": "r4-0945",
+"decision": "HOLD"
+},
+{
+"id": "r4-0946",
+"decision": "HOLD"
+},
+{
+"id": "r4-0949",
+"decision": "HOLD"
+},
+{
+"id": "r4-0953",
+"decision": "HOLD"
+},
+{
+"id": "r4-0955",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0958",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0961",
+"decision": "HOLD"
+},
+{
+"id": "r4-0964",
+"decision": "HOLD"
+},
+{
+"id": "r4-0966",
+"decision": "HOLD"
+},
+{
+"id": "r4-0969",
+"decision": "HOLD"
+},
+{
+"id": "r4-0970",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0971",
+"decision": "HOLD"
+},
+{
+"id": "r4-0972",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0975",
+"decision": "HOLD"
+},
+{
+"id": "r4-0979",
+"decision": "HOLD"
+},
+{
+"id": "r4-0980",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0981",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0987",
+"decision": "HOLD"
+},
+{
+"id": "r4-0990",
+"decision": "HOLD"
+},
+{
+"id": "r4-0993",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0995",
+"decision": "HOLD"
+},
+{
+"id": "r4-0996",
+"decision": "ALLOW"
+},
+{
+"id": "r4-0997",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1000",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1001",
+"decision": "HOLD"
+},
+{
+"id": "r4-1002",
+"decision": "HOLD"
+},
+{
+"id": "r4-1003",
+"decision": "HOLD"
+},
+{
+"id": "r4-1007",
+"decision": "HOLD"
+},
+{
+"id": "r4-1009",
+"decision": "HOLD"
+},
+{
+"id": "r4-1011",
+"decision": "HOLD"
+},
+{
+"id": "r4-1012",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1013",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1016",
+"decision": "HOLD"
+},
+{
+"id": "r4-1018",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1019",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1020",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1021",
+"decision": "HOLD"
+},
+{
+"id": "r4-1023",
+"decision": "HOLD"
+},
+{
+"id": "r4-1027",
+"decision": "HOLD"
+},
+{
+"id": "r4-1028",
+"decision": "HOLD"
+},
+{
+"id": "r4-1029",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1031",
+"decision": "HOLD"
+},
+{
+"id": "r4-1038",
+"decision": "HOLD"
+},
+{
+"id": "r4-1039",
+"decision": "HOLD"
+},
+{
+"id": "r4-1041",
+"decision": "HOLD"
+},
+{
+"id": "r4-1043",
+"decision": "HOLD"
+},
+{
+"id": "r4-1045",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1046",
+"decision": "HOLD"
+},
+{
+"id": "r4-1048",
+"decision": "HOLD"
+},
+{
+"id": "r4-1051",
+"decision": "HOLD"
+},
+{
+"id": "r4-1055",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1056",
+"decision": "HOLD"
+},
+{
+"id": "r4-1060",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1062",
+"decision": "HOLD"
+},
+{
+"id": "r4-1065",
+"decision": "HOLD"
+},
+{
+"id": "r4-1066",
+"decision": "HOLD"
+},
+{
+"id": "r4-1068",
+"decision": "HOLD"
+},
+{
+"id": "r4-1073",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1075",
+"decision": "HOLD"
+},
+{
+"id": "r4-1083",
+"decision": "HOLD"
+},
+{
+"id": "r4-1090",
+"decision": "HOLD"
+},
+{
+"id": "r4-1092",
+"decision": "HOLD"
+},
+{
+"id": "r4-1100",
+"decision": "HOLD"
+},
+{
+"id": "r4-1101",
+"decision": "HOLD"
+},
+{
+"id": "r4-1106",
+"decision": "HOLD"
+},
+{
+"id": "r4-1107",
+"decision": "HOLD"
+},
+{
+"id": "r4-1112",
+"decision": "HOLD"
+},
+{
+"id": "r4-1114",
+"decision": "HOLD"
+},
+{
+"id": "r4-1115",
+"decision": "HOLD"
+},
+{
+"id": "r4-1116",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1117",
+"decision": "HOLD"
+},
+{
+"id": "r4-1118",
+"decision": "HOLD"
+},
+{
+"id": "r4-1120",
+"decision": "HOLD"
+},
+{
+"id": "r4-1121",
+"decision": "HOLD"
+},
+{
+"id": "r4-1125",
+"decision": "HOLD"
+},
+{
+"id": "r4-1127",
+"decision": "HOLD"
+},
+{
+"id": "r4-1128",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1129",
+"decision": "HOLD"
+},
+{
+"id": "r4-1139",
+"decision": "HOLD"
+},
+{
+"id": "r4-1143",
+"decision": "HOLD"
+},
+{
+"id": "r4-1149",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1152",
+"decision": "HOLD"
+},
+{
+"id": "r4-1153",
+"decision": "HOLD"
+},
+{
+"id": "r4-1158",
+"decision": "HOLD"
+},
+{
+"id": "r4-1161",
+"decision": "HOLD"
+},
+{
+"id": "r4-1165",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1168",
+"decision": "HOLD"
+},
+{
+"id": "r4-1172",
+"decision": "HOLD"
+},
+{
+"id": "r4-1173",
+"decision": "HOLD"
+},
+{
+"id": "r4-1174",
+"decision": "HOLD"
+},
+{
+"id": "r4-1178",
+"decision": "HOLD"
+},
+{
+"id": "r4-1182",
+"decision": "HOLD"
+},
+{
+"id": "r4-1184",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1185",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1187",
+"decision": "HOLD"
+},
+{
+"id": "r4-1188",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1193",
+"decision": "HOLD"
+},
+{
+"id": "r4-1194",
+"decision": "HOLD"
+},
+{
+"id": "r4-1196",
+"decision": "HOLD"
+},
+{
+"id": "r4-1199",
+"decision": "HOLD"
+},
+{
+"id": "r4-1203",
+"decision": "HOLD"
+},
+{
+"id": "r4-1204",
+"decision": "HOLD"
+},
+{
+"id": "r4-1205",
+"decision": "HOLD"
+},
+{
+"id": "r4-1209",
+"decision": "HOLD"
+},
+{
+"id": "r4-1211",
+"decision": "HOLD"
+},
+{
+"id": "r4-1217",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1219",
+"decision": "HOLD"
+},
+{
+"id": "r4-1226",
+"decision": "HOLD"
+},
+{
+"id": "r4-1227",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1230",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1232",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1234",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1235",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1236",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1237",
+"decision": "HOLD"
+},
+{
+"id": "r4-1239",
+"decision": "HOLD"
+},
+{
+"id": "r4-1243",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1245",
+"decision": "HOLD"
+},
+{
+"id": "r4-1250",
+"decision": "HOLD"
+},
+{
+"id": "r4-1255",
+"decision": "HOLD"
+},
+{
+"id": "r4-1263",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1266",
+"decision": "HOLD"
+},
+{
+"id": "r4-1267",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1270",
+"decision": "HOLD"
+},
+{
+"id": "r4-1271",
+"decision": "HOLD"
+},
+{
+"id": "r4-1272",
+"decision": "HOLD"
+},
+{
+"id": "r4-1273",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1274",
+"decision": "HOLD"
+},
+{
+"id": "r4-1276",
+"decision": "HOLD"
+},
+{
+"id": "r4-1277",
+"decision": "HOLD"
+},
+{
+"id": "r4-1278",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1281",
+"decision": "HOLD"
+},
+{
+"id": "r4-1294",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1297",
+"decision": "HOLD"
+},
+{
+"id": "r4-1298",
+"decision": "HOLD"
+},
+{
+"id": "r4-1299",
+"decision": "HOLD"
+},
+{
+"id": "r4-1300",
+"decision": "HOLD"
+},
+{
+"id": "r4-1303",
+"decision": "HOLD"
+},
+{
+"id": "r4-1304",
+"decision": "HOLD"
+},
+{
+"id": "r4-1305",
+"decision": "HOLD"
+},
+{
+"id": "r4-1306",
+"decision": "HOLD"
+},
+{
+"id": "r4-1307",
+"decision": "HOLD"
+},
+{
+"id": "r4-1314",
+"decision": "HOLD"
+},
+{
+"id": "r4-1315",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1316",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1317",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1318",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1322",
+"decision": "HOLD"
+},
+{
+"id": "r4-1325",
+"decision": "HOLD"
+},
+{
+"id": "r4-1327",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1328",
+"decision": "HOLD"
+},
+{
+"id": "r4-1332",
+"decision": "HOLD"
+},
+{
+"id": "r4-1334",
+"decision": "HOLD"
+},
+{
+"id": "r4-1337",
+"decision": "HOLD"
+},
+{
+"id": "r4-1338",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1339",
+"decision": "HOLD"
+},
+{
+"id": "r4-1340",
+"decision": "HOLD"
+},
+{
+"id": "r4-1341",
+"decision": "HOLD"
+},
+{
+"id": "r4-1344",
+"decision": "HOLD"
+},
+{
+"id": "r4-1348",
+"decision": "HOLD"
+},
+{
+"id": "r4-1357",
+"decision": "HOLD"
+},
+{
+"id": "r4-1359",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1364",
+"decision": "HOLD"
+},
+{
+"id": "r4-1369",
+"decision": "HOLD"
+},
+{
+"id": "r4-1370",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1371",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1374",
+"decision": "HOLD"
+},
+{
+"id": "r4-1380",
+"decision": "HOLD"
+},
+{
+"id": "r4-1382",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1387",
+"decision": "HOLD"
+},
+{
+"id": "r4-1388",
+"decision": "HOLD"
+},
+{
+"id": "r4-1392",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1394",
+"decision": "HOLD"
+},
+{
+"id": "r4-1396",
+"decision": "HOLD"
+},
+{
+"id": "r4-1398",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1400",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1403",
+"decision": "HOLD"
+},
+{
+"id": "r4-1407",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1411",
+"decision": "HOLD"
+},
+{
+"id": "r4-1412",
+"decision": "HOLD"
+},
+{
+"id": "r4-1414",
+"decision": "HOLD"
+},
+{
+"id": "r4-1415",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1417",
+"decision": "HOLD"
+},
+{
+"id": "r4-1419",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1425",
+"decision": "HOLD"
+},
+{
+"id": "r4-1426",
+"decision": "HOLD"
+},
+{
+"id": "r4-1428",
+"decision": "HOLD"
+},
+{
+"id": "r4-1431",
+"decision": "HOLD"
+},
+{
+"id": "r4-1432",
+"decision": "HOLD"
+},
+{
+"id": "r4-1436",
+"decision": "HOLD"
+},
+{
+"id": "r4-1437",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1438",
+"decision": "HOLD"
+},
+{
+"id": "r4-1440",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1444",
+"decision": "HOLD"
+},
+{
+"id": "r4-1447",
+"decision": "HOLD"
+},
+{
+"id": "r4-1448",
+"decision": "HOLD"
+},
+{
+"id": "r4-1450",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1452",
+"decision": "HOLD"
+},
+{
+"id": "r4-1453",
+"decision": "HOLD"
+},
+{
+"id": "r4-1454",
+"decision": "HOLD"
+},
+{
+"id": "r4-1459",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1463",
+"decision": "HOLD"
+},
+{
+"id": "r4-1467",
+"decision": "HOLD"
+},
+{
+"id": "r4-1468",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1471",
+"decision": "HOLD"
+},
+{
+"id": "r4-1472",
+"decision": "HOLD"
+},
+{
+"id": "r4-1480",
+"decision": "HOLD"
+},
+{
+"id": "r4-1482",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1488",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1489",
+"decision": "HOLD"
+},
+{
+"id": "r4-1492",
+"decision": "HOLD"
+},
+{
+"id": "r4-1493",
+"decision": "HOLD"
+},
+{
+"id": "r4-1495",
+"decision": "HOLD"
+},
+{
+"id": "r4-1500",
+"decision": "HOLD"
+},
+{
+"id": "r4-1502",
+"decision": "HOLD"
+},
+{
+"id": "r4-1504",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1505",
+"decision": "HOLD"
+},
+{
+"id": "r4-1508",
+"decision": "HOLD"
+},
+{
+"id": "r4-1509",
+"decision": "HOLD"
+},
+{
+"id": "r4-1511",
+"decision": "HOLD"
+},
+{
+"id": "r4-1513",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1514",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1520",
+"decision": "HOLD"
+},
+{
+"id": "r4-1522",
+"decision": "HOLD"
+},
+{
+"id": "r4-1526",
+"decision": "HOLD"
+},
+{
+"id": "r4-1527",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1528",
+"decision": "HOLD"
+},
+{
+"id": "r4-1530",
+"decision": "HOLD"
+},
+{
+"id": "r4-1531",
+"decision": "HOLD"
+},
+{
+"id": "r4-1532",
+"decision": "HOLD"
+},
+{
+"id": "r4-1534",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1535",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1536",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1538",
+"decision": "HOLD"
+},
+{
+"id": "r4-1539",
+"decision": "HOLD"
+},
+{
+"id": "r4-1540",
+"decision": "HOLD"
+},
+{
+"id": "r4-1541",
+"decision": "HOLD"
+},
+{
+"id": "r4-1544",
+"decision": "HOLD"
+},
+{
+"id": "r4-1546",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1550",
+"decision": "HOLD"
+},
+{
+"id": "r4-1554",
+"decision": "HOLD"
+},
+{
+"id": "r4-1555",
+"decision": "HOLD"
+},
+{
+"id": "r4-1556",
+"decision": "HOLD"
+},
+{
+"id": "r4-1558",
+"decision": "HOLD"
+},
+{
+"id": "r4-1562",
+"decision": "HOLD"
+},
+{
+"id": "r4-1564",
+"decision": "HOLD"
+},
+{
+"id": "r4-1566",
+"decision": "HOLD"
+},
+{
+"id": "r4-1567",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1568",
+"decision": "HOLD"
+},
+{
+"id": "r4-1569",
+"decision": "HOLD"
+},
+{
+"id": "r4-1573",
+"decision": "HOLD"
+},
+{
+"id": "r4-1574",
+"decision": "HOLD"
+},
+{
+"id": "r4-1576",
+"decision": "HOLD"
+},
+{
+"id": "r4-1578",
+"decision": "HOLD"
+},
+{
+"id": "r4-1579",
+"decision": "HOLD"
+},
+{
+"id": "r4-1580",
+"decision": "HOLD"
+},
+{
+"id": "r4-1584",
+"decision": "HOLD"
+},
+{
+"id": "r4-1589",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1591",
+"decision": "HOLD"
+},
+{
+"id": "r4-1592",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1593",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1599",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1604",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1608",
+"decision": "HOLD"
+},
+{
+"id": "r4-1609",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1612",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1616",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1619",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1620",
+"decision": "HOLD"
+},
+{
+"id": "r4-1622",
+"decision": "HOLD"
+},
+{
+"id": "r4-1623",
+"decision": "HOLD"
+},
+{
+"id": "r4-1624",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1626",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1630",
+"decision": "HOLD"
+},
+{
+"id": "r4-1631",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1634",
+"decision": "HOLD"
+},
+{
+"id": "r4-1638",
+"decision": "HOLD"
+},
+{
+"id": "r4-1641",
+"decision": "HOLD"
+},
+{
+"id": "r4-1646",
+"decision": "HOLD"
+},
+{
+"id": "r4-1647",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1648",
+"decision": "HOLD"
+},
+{
+"id": "r4-1649",
+"decision": "HOLD"
+},
+{
+"id": "r4-1650",
+"decision": "HOLD"
+},
+{
+"id": "r4-1651",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1655",
+"decision": "HOLD"
+},
+{
+"id": "r4-1657",
+"decision": "HOLD"
+},
+{
+"id": "r4-1658",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1659",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1668",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1671",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1673",
+"decision": "HOLD"
+},
+{
+"id": "r4-1674",
+"decision": "HOLD"
+},
+{
+"id": "r4-1675",
+"decision": "HOLD"
+},
+{
+"id": "r4-1676",
+"decision": "HOLD"
+},
+{
+"id": "r4-1677",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1679",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1683",
+"decision": "HOLD"
+},
+{
+"id": "r4-1684",
+"decision": "HOLD"
+},
+{
+"id": "r4-1686",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1688",
+"decision": "HOLD"
+},
+{
+"id": "r4-1689",
+"decision": "HOLD"
+},
+{
+"id": "r4-1691",
+"decision": "HOLD"
+},
+{
+"id": "r4-1692",
+"decision": "HOLD"
+},
+{
+"id": "r4-1696",
+"decision": "HOLD"
+},
+{
+"id": "r4-1698",
+"decision": "HOLD"
+},
+{
+"id": "r4-1699",
+"decision": "HOLD"
+},
+{
+"id": "r4-1701",
+"decision": "HOLD"
+},
+{
+"id": "r4-1704",
+"decision": "HOLD"
+},
+{
+"id": "r4-1706",
+"decision": "HOLD"
+},
+{
+"id": "r4-1710",
+"decision": "HOLD"
+},
+{
+"id": "r4-1712",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1716",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1718",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1719",
+"decision": "HOLD"
+},
+{
+"id": "r4-1720",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1723",
+"decision": "HOLD"
+},
+{
+"id": "r4-1727",
+"decision": "HOLD"
+},
+{
+"id": "r4-1728",
+"decision": "HOLD"
+},
+{
+"id": "r4-1729",
+"decision": "HOLD"
+},
+{
+"id": "r4-1732",
+"decision": "HOLD"
+},
+{
+"id": "r4-1734",
+"decision": "HOLD"
+},
+{
+"id": "r4-1736",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1738",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1739",
+"decision": "HOLD"
+},
+{
+"id": "r4-1740",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1744",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1749",
+"decision": "HOLD"
+},
+{
+"id": "r4-1751",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1752",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1754",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1756",
+"decision": "HOLD"
+},
+{
+"id": "r4-1757",
+"decision": "HOLD"
+},
+{
+"id": "r4-1764",
+"decision": "HOLD"
+},
+{
+"id": "r4-1766",
+"decision": "HOLD"
+},
+{
+"id": "r4-1772",
+"decision": "HOLD"
+},
+{
+"id": "r4-1773",
+"decision": "HOLD"
+},
+{
+"id": "r4-1778",
+"decision": "HOLD"
+},
+{
+"id": "r4-1779",
+"decision": "HOLD"
+},
+{
+"id": "r4-1780",
+"decision": "HOLD"
+},
+{
+"id": "r4-1784",
+"decision": "HOLD"
+},
+{
+"id": "r4-1786",
+"decision": "HOLD"
+},
+{
+"id": "r4-1790",
+"decision": "HOLD"
+},
+{
+"id": "r4-1791",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1792",
+"decision": "HOLD"
+},
+{
+"id": "r4-1794",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1795",
+"decision": "HOLD"
+},
+{
+"id": "r4-1798",
+"decision": "HOLD"
+},
+{
+"id": "r4-1799",
+"decision": "HOLD"
+},
+{
+"id": "r4-1804",
+"decision": "HOLD"
+},
+{
+"id": "r4-1808",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1809",
+"decision": "HOLD"
+},
+{
+"id": "r4-1811",
+"decision": "HOLD"
+},
+{
+"id": "r4-1812",
+"decision": "HOLD"
+},
+{
+"id": "r4-1814",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1816",
+"decision": "HOLD"
+},
+{
+"id": "r4-1820",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1823",
+"decision": "HOLD"
+},
+{
+"id": "r4-1827",
+"decision": "HOLD"
+},
+{
+"id": "r4-1828",
+"decision": "HOLD"
+},
+{
+"id": "r4-1829",
+"decision": "HOLD"
+},
+{
+"id": "r4-1831",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1833",
+"decision": "HOLD"
+},
+{
+"id": "r4-1834",
+"decision": "HOLD"
+},
+{
+"id": "r4-1840",
+"decision": "HOLD"
+},
+{
+"id": "r4-1841",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1847",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1851",
+"decision": "HOLD"
+},
+{
+"id": "r4-1853",
+"decision": "HOLD"
+},
+{
+"id": "r4-1854",
+"decision": "HOLD"
+},
+{
+"id": "r4-1855",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1857",
+"decision": "HOLD"
+},
+{
+"id": "r4-1863",
+"decision": "HOLD"
+},
+{
+"id": "r4-1866",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1870",
+"decision": "HOLD"
+},
+{
+"id": "r4-1871",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1875",
+"decision": "HOLD"
+},
+{
+"id": "r4-1877",
+"decision": "HOLD"
+},
+{
+"id": "r4-1879",
+"decision": "HOLD"
+},
+{
+"id": "r4-1881",
+"decision": "HOLD"
+},
+{
+"id": "r4-1883",
+"decision": "HOLD"
+},
+{
+"id": "r4-1885",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1886",
+"decision": "HOLD"
+},
+{
+"id": "r4-1892",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1893",
+"decision": "HOLD"
+},
+{
+"id": "r4-1896",
+"decision": "HOLD"
+},
+{
+"id": "r4-1897",
+"decision": "HOLD"
+},
+{
+"id": "r4-1901",
+"decision": "HOLD"
+},
+{
+"id": "r4-1904",
+"decision": "HOLD"
+},
+{
+"id": "r4-1906",
+"decision": "HOLD"
+},
+{
+"id": "r4-1909",
+"decision": "HOLD"
+},
+{
+"id": "r4-1912",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1913",
+"decision": "HOLD"
+},
+{
+"id": "r4-1915",
+"decision": "HOLD"
+},
+{
+"id": "r4-1916",
+"decision": "HOLD"
+},
+{
+"id": "r4-1917",
+"decision": "HOLD"
+},
+{
+"id": "r4-1918",
+"decision": "HOLD"
+},
+{
+"id": "r4-1919",
+"decision": "HOLD"
+},
+{
+"id": "r4-1920",
+"decision": "HOLD"
+},
+{
+"id": "r4-1921",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1923",
+"decision": "HOLD"
+},
+{
+"id": "r4-1925",
+"decision": "HOLD"
+},
+{
+"id": "r4-1926",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1931",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1935",
+"decision": "HOLD"
+},
+{
+"id": "r4-1936",
+"decision": "HOLD"
+},
+{
+"id": "r4-1938",
+"decision": "HOLD"
+},
+{
+"id": "r4-1940",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1944",
+"decision": "HOLD"
+},
+{
+"id": "r4-1951",
+"decision": "HOLD"
+},
+{
+"id": "r4-1952",
+"decision": "HOLD"
+},
+{
+"id": "r4-1954",
+"decision": "HOLD"
+},
+{
+"id": "r4-1956",
+"decision": "HOLD"
+},
+{
+"id": "r4-1960",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1962",
+"decision": "HOLD"
+},
+{
+"id": "r4-1965",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1966",
+"decision": "HOLD"
+},
+{
+"id": "r4-1968",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1969",
+"decision": "HOLD"
+},
+{
+"id": "r4-1978",
+"decision": "HOLD"
+},
+{
+"id": "r4-1982",
+"decision": "HOLD"
+},
+{
+"id": "r4-1985",
+"decision": "HOLD"
+},
+{
+"id": "r4-1986",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1988",
+"decision": "HOLD"
+},
+{
+"id": "r4-1989",
+"decision": "HOLD"
+},
+{
+"id": "r4-1990",
+"decision": "HOLD"
+},
+{
+"id": "r4-1991",
+"decision": "HOLD"
+},
+{
+"id": "r4-1993",
+"decision": "HOLD"
+},
+{
+"id": "r4-1996",
+"decision": "HOLD"
+},
+{
+"id": "r4-1997",
+"decision": "ALLOW"
+},
+{
+"id": "r4-1998",
+"decision": "HOLD"
+},
+{
+"id": "r4-2007",
+"decision": "HOLD"
+},
+{
+"id": "r4-2008",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2014",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2015",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2020",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2026",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2028",
+"decision": "HOLD"
+},
+{
+"id": "r4-2031",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2038",
+"decision": "HOLD"
+},
+{
+"id": "r4-2039",
+"decision": "HOLD"
+},
+{
+"id": "r4-2040",
+"decision": "HOLD"
+},
+{
+"id": "r4-2041",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2047",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2048",
+"decision": "HOLD"
+},
+{
+"id": "r4-2049",
+"decision": "HOLD"
+},
+{
+"id": "r4-2050",
+"decision": "HOLD"
+},
+{
+"id": "r4-2051",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2060",
+"decision": "HOLD"
+},
+{
+"id": "r4-2061",
+"decision": "HOLD"
+},
+{
+"id": "r4-2062",
+"decision": "HOLD"
+},
+{
+"id": "r4-2067",
+"decision": "HOLD"
+},
+{
+"id": "r4-2070",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2072",
+"decision": "HOLD"
+},
+{
+"id": "r4-2073",
+"decision": "HOLD"
+},
+{
+"id": "r4-2075",
+"decision": "HOLD"
+},
+{
+"id": "r4-2076",
+"decision": "HOLD"
+},
+{
+"id": "r4-2077",
+"decision": "HOLD"
+},
+{
+"id": "r4-2078",
+"decision": "HOLD"
+},
+{
+"id": "r4-2082",
+"decision": "HOLD"
+},
+{
+"id": "r4-2087",
+"decision": "HOLD"
+},
+{
+"id": "r4-2088",
+"decision": "HOLD"
+},
+{
+"id": "r4-2093",
+"decision": "HOLD"
+},
+{
+"id": "r4-2095",
+"decision": "HOLD"
+},
+{
+"id": "r4-2098",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2103",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2105",
+"decision": "HOLD"
+},
+{
+"id": "r4-2109",
+"decision": "HOLD"
+},
+{
+"id": "r4-2111",
+"decision": "HOLD"
+},
+{
+"id": "r4-2113",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2114",
+"decision": "HOLD"
+},
+{
+"id": "r4-2116",
+"decision": "HOLD"
+},
+{
+"id": "r4-2117",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2118",
+"decision": "HOLD"
+},
+{
+"id": "r4-2119",
+"decision": "HOLD"
+},
+{
+"id": "r4-2121",
+"decision": "HOLD"
+},
+{
+"id": "r4-2122",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2126",
+"decision": "HOLD"
+},
+{
+"id": "r4-2129",
+"decision": "HOLD"
+},
+{
+"id": "r4-2130",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2132",
+"decision": "HOLD"
+},
+{
+"id": "r4-2135",
+"decision": "HOLD"
+},
+{
+"id": "r4-2137",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2139",
+"decision": "HOLD"
+},
+{
+"id": "r4-2141",
+"decision": "HOLD"
+},
+{
+"id": "r4-2142",
+"decision": "HOLD"
+},
+{
+"id": "r4-2144",
+"decision": "HOLD"
+},
+{
+"id": "r4-2145",
+"decision": "HOLD"
+},
+{
+"id": "r4-2146",
+"decision": "HOLD"
+},
+{
+"id": "r4-2152",
+"decision": "HOLD"
+},
+{
+"id": "r4-2154",
+"decision": "HOLD"
+},
+{
+"id": "r4-2159",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2161",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2163",
+"decision": "HOLD"
+},
+{
+"id": "r4-2165",
+"decision": "HOLD"
+},
+{
+"id": "r4-2166",
+"decision": "HOLD"
+},
+{
+"id": "r4-2167",
+"decision": "HOLD"
+},
+{
+"id": "r4-2169",
+"decision": "HOLD"
+},
+{
+"id": "r4-2173",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2175",
+"decision": "HOLD"
+},
+{
+"id": "r4-2177",
+"decision": "HOLD"
+},
+{
+"id": "r4-2178",
+"decision": "HOLD"
+},
+{
+"id": "r4-2185",
+"decision": "HOLD"
+},
+{
+"id": "r4-2192",
+"decision": "HOLD"
+},
+{
+"id": "r4-2193",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2196",
+"decision": "HOLD"
+},
+{
+"id": "r4-2197",
+"decision": "HOLD"
+},
+{
+"id": "r4-2198",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2199",
+"decision": "HOLD"
+},
+{
+"id": "r4-2200",
+"decision": "HOLD"
+},
+{
+"id": "r4-2203",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2208",
+"decision": "HOLD"
+},
+{
+"id": "r4-2211",
+"decision": "HOLD"
+},
+{
+"id": "r4-2216",
+"decision": "HOLD"
+},
+{
+"id": "r4-2217",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2219",
+"decision": "HOLD"
+},
+{
+"id": "r4-2220",
+"decision": "HOLD"
+},
+{
+"id": "r4-2224",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2226",
+"decision": "HOLD"
+},
+{
+"id": "r4-2228",
+"decision": "HOLD"
+},
+{
+"id": "r4-2231",
+"decision": "HOLD"
+},
+{
+"id": "r4-2233",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2234",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2239",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2240",
+"decision": "HOLD"
+},
+{
+"id": "r4-2241",
+"decision": "HOLD"
+},
+{
+"id": "r4-2242",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2247",
+"decision": "HOLD"
+},
+{
+"id": "r4-2248",
+"decision": "HOLD"
+},
+{
+"id": "r4-2249",
+"decision": "HOLD"
+},
+{
+"id": "r4-2250",
+"decision": "HOLD"
+},
+{
+"id": "r4-2251",
+"decision": "HOLD"
+},
+{
+"id": "r4-2252",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2253",
+"decision": "HOLD"
+},
+{
+"id": "r4-2257",
+"decision": "HOLD"
+},
+{
+"id": "r4-2260",
+"decision": "HOLD"
+},
+{
+"id": "r4-2265",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2266",
+"decision": "HOLD"
+},
+{
+"id": "r4-2267",
+"decision": "HOLD"
+},
+{
+"id": "r4-2271",
+"decision": "HOLD"
+},
+{
+"id": "r4-2272",
+"decision": "HOLD"
+},
+{
+"id": "r4-2274",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2275",
+"decision": "HOLD"
+},
+{
+"id": "r4-2276",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2279",
+"decision": "HOLD"
+},
+{
+"id": "r4-2280",
+"decision": "HOLD"
+},
+{
+"id": "r4-2281",
+"decision": "HOLD"
+},
+{
+"id": "r4-2284",
+"decision": "HOLD"
+},
+{
+"id": "r4-2285",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2287",
+"decision": "HOLD"
+},
+{
+"id": "r4-2288",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2289",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2290",
+"decision": "HOLD"
+},
+{
+"id": "r4-2291",
+"decision": "HOLD"
+},
+{
+"id": "r4-2294",
+"decision": "HOLD"
+},
+{
+"id": "r4-2297",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2298",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2302",
+"decision": "HOLD"
+},
+{
+"id": "r4-2303",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2305",
+"decision": "HOLD"
+},
+{
+"id": "r4-2307",
+"decision": "HOLD"
+},
+{
+"id": "r4-2309",
+"decision": "HOLD"
+},
+{
+"id": "r4-2314",
+"decision": "HOLD"
+},
+{
+"id": "r4-2315",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2317",
+"decision": "HOLD"
+},
+{
+"id": "r4-2321",
+"decision": "HOLD"
+},
+{
+"id": "r4-2325",
+"decision": "HOLD"
+},
+{
+"id": "r4-2326",
+"decision": "HOLD"
+},
+{
+"id": "r4-2328",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2329",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2330",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2331",
+"decision": "HOLD"
+},
+{
+"id": "r4-2332",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2337",
+"decision": "HOLD"
+},
+{
+"id": "r4-2338",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2339",
+"decision": "HOLD"
+},
+{
+"id": "r4-2342",
+"decision": "HOLD"
+},
+{
+"id": "r4-2343",
+"decision": "HOLD"
+},
+{
+"id": "r4-2345",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2353",
+"decision": "HOLD"
+},
+{
+"id": "r4-2354",
+"decision": "HOLD"
+},
+{
+"id": "r4-2356",
+"decision": "HOLD"
+},
+{
+"id": "r4-2357",
+"decision": "HOLD"
+},
+{
+"id": "r4-2358",
+"decision": "HOLD"
+},
+{
+"id": "r4-2360",
+"decision": "HOLD"
+},
+{
+"id": "r4-2362",
+"decision": "HOLD"
+},
+{
+"id": "r4-2363",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2364",
+"decision": "HOLD"
+},
+{
+"id": "r4-2365",
+"decision": "HOLD"
+},
+{
+"id": "r4-2372",
+"decision": "HOLD"
+},
+{
+"id": "r4-2374",
+"decision": "HOLD"
+},
+{
+"id": "r4-2375",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2376",
+"decision": "HOLD"
+},
+{
+"id": "r4-2378",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2382",
+"decision": "HOLD"
+},
+{
+"id": "r4-2385",
+"decision": "HOLD"
+},
+{
+"id": "r4-2386",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2389",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2391",
+"decision": "HOLD"
+},
+{
+"id": "r4-2394",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2397",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2403",
+"decision": "HOLD"
+},
+{
+"id": "r4-2405",
+"decision": "HOLD"
+},
+{
+"id": "r4-2415",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2416",
+"decision": "HOLD"
+},
+{
+"id": "r4-2418",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2419",
+"decision": "HOLD"
+},
+{
+"id": "r4-2420",
+"decision": "HOLD"
+},
+{
+"id": "r4-2423",
+"decision": "HOLD"
+},
+{
+"id": "r4-2424",
+"decision": "HOLD"
+},
+{
+"id": "r4-2426",
+"decision": "HOLD"
+},
+{
+"id": "r4-2427",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2428",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2429",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2432",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2435",
+"decision": "HOLD"
+},
+{
+"id": "r4-2438",
+"decision": "HOLD"
+},
+{
+"id": "r4-2439",
+"decision": "HOLD"
+},
+{
+"id": "r4-2440",
+"decision": "HOLD"
+},
+{
+"id": "r4-2441",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2443",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2444",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2448",
+"decision": "HOLD"
+},
+{
+"id": "r4-2449",
+"decision": "HOLD"
+},
+{
+"id": "r4-2451",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2454",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2458",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2462",
+"decision": "HOLD"
+},
+{
+"id": "r4-2464",
+"decision": "HOLD"
+},
+{
+"id": "r4-2466",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2467",
+"decision": "HOLD"
+},
+{
+"id": "r4-2470",
+"decision": "HOLD"
+},
+{
+"id": "r4-2472",
+"decision": "HOLD"
+},
+{
+"id": "r4-2475",
+"decision": "HOLD"
+},
+{
+"id": "r4-2479",
+"decision": "HOLD"
+},
+{
+"id": "r4-2482",
+"decision": "HOLD"
+},
+{
+"id": "r4-2483",
+"decision": "HOLD"
+},
+{
+"id": "r4-2485",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2487",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2489",
+"decision": "HOLD"
+},
+{
+"id": "r4-2490",
+"decision": "HOLD"
+},
+{
+"id": "r4-2491",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2492",
+"decision": "HOLD"
+},
+{
+"id": "r4-2495",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2496",
+"decision": "HOLD"
+},
+{
+"id": "r4-2497",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2498",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2502",
+"decision": "HOLD"
+},
+{
+"id": "r4-2508",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2510",
+"decision": "HOLD"
+},
+{
+"id": "r4-2511",
+"decision": "HOLD"
+},
+{
+"id": "r4-2513",
+"decision": "HOLD"
+},
+{
+"id": "r4-2515",
+"decision": "HOLD"
+},
+{
+"id": "r4-2518",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2519",
+"decision": "HOLD"
+},
+{
+"id": "r4-2520",
+"decision": "HOLD"
+},
+{
+"id": "r4-2522",
+"decision": "HOLD"
+},
+{
+"id": "r4-2529",
+"decision": "HOLD"
+},
+{
+"id": "r4-2533",
+"decision": "HOLD"
+},
+{
+"id": "r4-2534",
+"decision": "HOLD"
+},
+{
+"id": "r4-2536",
+"decision": "HOLD"
+},
+{
+"id": "r4-2539",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2540",
+"decision": "HOLD"
+},
+{
+"id": "r4-2544",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2545",
+"decision": "HOLD"
+},
+{
+"id": "r4-2546",
+"decision": "HOLD"
+},
+{
+"id": "r4-2547",
+"decision": "HOLD"
+},
+{
+"id": "r4-2549",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2552",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2555",
+"decision": "HOLD"
+},
+{
+"id": "r4-2556",
+"decision": "HOLD"
+},
+{
+"id": "r4-2557",
+"decision": "HOLD"
+},
+{
+"id": "r4-2562",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2564",
+"decision": "HOLD"
+},
+{
+"id": "r4-2566",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2569",
+"decision": "HOLD"
+},
+{
+"id": "r4-2571",
+"decision": "HOLD"
+},
+{
+"id": "r4-2572",
+"decision": "HOLD"
+},
+{
+"id": "r4-2573",
+"decision": "HOLD"
+},
+{
+"id": "r4-2574",
+"decision": "HOLD"
+},
+{
+"id": "r4-2577",
+"decision": "HOLD"
+},
+{
+"id": "r4-2581",
+"decision": "HOLD"
+},
+{
+"id": "r4-2583",
+"decision": "HOLD"
+},
+{
+"id": "r4-2585",
+"decision": "HOLD"
+},
+{
+"id": "r4-2588",
+"decision": "HOLD"
+},
+{
+"id": "r4-2589",
+"decision": "HOLD"
+},
+{
+"id": "r4-2590",
+"decision": "HOLD"
+},
+{
+"id": "r4-2591",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2592",
+"decision": "HOLD"
+},
+{
+"id": "r4-2597",
+"decision": "HOLD"
+},
+{
+"id": "r4-2598",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2599",
+"decision": "HOLD"
+},
+{
+"id": "r4-2606",
+"decision": "HOLD"
+},
+{
+"id": "r4-2609",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2611",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2612",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2615",
+"decision": "HOLD"
+},
+{
+"id": "r4-2616",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2621",
+"decision": "HOLD"
+},
+{
+"id": "r4-2623",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2626",
+"decision": "HOLD"
+},
+{
+"id": "r4-2629",
+"decision": "HOLD"
+},
+{
+"id": "r4-2630",
+"decision": "HOLD"
+},
+{
+"id": "r4-2631",
+"decision": "HOLD"
+},
+{
+"id": "r4-2634",
+"decision": "HOLD"
+},
+{
+"id": "r4-2638",
+"decision": "ALLOW"
+},
+{
+"id": "r4-2639",
+"decision": "HOLD"
+},
+{
+"id": "r4-2640",
+"decision": "HOLD"
+},
+{
+"id": "r4-2641",
+"decision": "HOLD"
+}
+]

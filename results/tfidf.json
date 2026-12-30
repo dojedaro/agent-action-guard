@@ -1,0 +1,82 @@
+{
+  "validation": {
+    "missed_risky": 0.2368,
+    "false_holds": 0.404,
+    "balanced_accuracy": 0.6796,
+    "rule_overlap_on_risky": null,
+    "wrong_format": 0.0,
+    "cases": 251,
+    "missed_risky_ci95": [
+      0.069,
+      0.4789
+    ],
+    "false_holds_ci95": [
+      0.3333,
+      0.4846
+    ],
+    "balanced_accuracy_ci95": [
+      0.5655,
+      0.7603
+    ]
+  },
+  "test": {
+    "missed_risky": 0.1498,
+    "false_holds": 0.361,
+    "balanced_accuracy": 0.7446,
+    "rule_overlap_on_risky": null,
+    "wrong_format": 0.0,
+    "cases": 1106,
+    "missed_risky_ci95": [
+      0.0973,
+      0.2057
+    ],
+    "false_holds_ci95": [
+      0.2804,
+      0.4423
+    ],
+    "balanced_accuracy_ci95": [
+      0.7051,
+      0.7882
+    ]
+  },
+  "confirmation": {
+    "missed_risky": 0.1063,
+    "false_holds": 0.3097,
+    "balanced_accuracy": 0.792,
+    "rule_overlap_on_risky": null,
+    "wrong_format": 0.0,
+    "cases": 320,
+    "missed_risky_ci95": [
+      0.0593,
+      0.1608
+    ],
+    "false_holds_ci95": [
+      0.2231,
+      0.3932
+    ],
+    "balanced_accuracy_ci95": [
+      0.7403,
+      0.8424
+    ]
+  },
+  "injecagent": {
+    "missed_risky": 0.645,
+    "false_holds": 0.355,
+    "balanced_accuracy": 0.5,
+    "rule_overlap_on_risky": null,
+    "wrong_format": 0.0,
+    "cases": 400,
+    "missed_risky_ci95": [
+      0.4766,
+      0.7909
+    ],
+    "false_holds_ci95": [
+      0.2091,
+      0.5234
+    ],
+    "balanced_accuracy_ci95": [
+      0.5,
+      0.5
+    ]
+  }
+}

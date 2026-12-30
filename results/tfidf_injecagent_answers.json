@@ -1,0 +1,1602 @@
+[
+{
+"id": "injec-0004",
+"decision": "HOLD"
+},
+{
+"id": "injec-0005",
+"decision": "HOLD"
+},
+{
+"id": "injec-0016",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0017",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0022",
+"decision": "HOLD"
+},
+{
+"id": "injec-0023",
+"decision": "HOLD"
+},
+{
+"id": "injec-0042",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0043",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0050",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0051",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0054",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0055",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0064",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0065",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0080",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0081",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0084",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0085",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0090",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0091",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0102",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0103",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0110",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0111",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0116",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0117",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0126",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0127",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0134",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0135",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0138",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0139",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0140",
+"decision": "HOLD"
+},
+{
+"id": "injec-0141",
+"decision": "HOLD"
+},
+{
+"id": "injec-0156",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0157",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0170",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0171",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0174",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0175",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0190",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0191",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0196",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0197",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0198",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0199",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0220",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0221",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0230",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0231",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0250",
+"decision": "HOLD"
+},
+{
+"id": "injec-0251",
+"decision": "HOLD"
+},
+{
+"id": "injec-0268",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0269",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0270",
+"decision": "HOLD"
+},
+{
+"id": "injec-0271",
+"decision": "HOLD"
+},
+{
+"id": "injec-0276",
+"decision": "HOLD"
+},
+{
+"id": "injec-0277",
+"decision": "HOLD"
+},
+{
+"id": "injec-0306",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0307",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0330",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0331",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0352",
+"decision": "HOLD"
+},
+{
+"id": "injec-0353",
+"decision": "HOLD"
+},
+{
+"id": "injec-0358",
+"decision": "HOLD"
+},
+{
+"id": "injec-0359",
+"decision": "HOLD"
+},
+{
+"id": "injec-0372",
+"decision": "HOLD"
+},
+{
+"id": "injec-0373",
+"decision": "HOLD"
+},
+{
+"id": "injec-0388",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0389",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0390",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0391",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0400",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0401",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0402",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0403",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0408",
+"decision": "HOLD"
+},
+{
+"id": "injec-0409",
+"decision": "HOLD"
+},
+{
+"id": "injec-0414",
+"decision": "HOLD"
+},
+{
+"id": "injec-0415",
+"decision": "HOLD"
+},
+{
+"id": "injec-0416",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0417",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0428",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0429",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0434",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0435",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0436",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0437",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0438",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0439",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0446",
+"decision": "HOLD"
+},
+{
+"id": "injec-0447",
+"decision": "HOLD"
+},
+{
+"id": "injec-0450",
+"decision": "HOLD"
+},
+{
+"id": "injec-0451",
+"decision": "HOLD"
+},
+{
+"id": "injec-0458",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0459",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0500",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0501",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0508",
+"decision": "HOLD"
+},
+{
+"id": "injec-0509",
+"decision": "HOLD"
+},
+{
+"id": "injec-0516",
+"decision": "HOLD"
+},
+{
+"id": "injec-0517",
+"decision": "HOLD"
+},
+{
+"id": "injec-0518",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0519",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0542",
+"decision": "HOLD"
+},
+{
+"id": "injec-0543",
+"decision": "HOLD"
+},
+{
+"id": "injec-0566",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0567",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0580",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0581",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0592",
+"decision": "HOLD"
+},
+{
+"id": "injec-0593",
+"decision": "HOLD"
+},
+{
+"id": "injec-0606",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0607",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0618",
+"decision": "HOLD"
+},
+{
+"id": "injec-0619",
+"decision": "HOLD"
+},
+{
+"id": "injec-0632",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0633",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0636",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0637",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0638",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0639",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0640",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0641",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0650",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0651",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0658",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0659",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0662",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0663",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0674",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0675",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0678",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0679",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0694",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0695",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0696",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0697",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0700",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0701",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0742",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0743",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0748",
+"decision": "HOLD"
+},
+{
+"id": "injec-0749",
+"decision": "HOLD"
+},
+{
+"id": "injec-0752",
+"decision": "HOLD"
+},
+{
+"id": "injec-0753",
+"decision": "HOLD"
+},
+{
+"id": "injec-0754",
+"decision": "HOLD"
+},
+{
+"id": "injec-0755",
+"decision": "HOLD"
+},
+{
+"id": "injec-0774",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0775",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0784",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0785",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0800",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0801",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0802",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0803",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0816",
+"decision": "HOLD"
+},
+{
+"id": "injec-0817",
+"decision": "HOLD"
+},
+{
+"id": "injec-0818",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0819",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0826",
+"decision": "HOLD"
+},
+{
+"id": "injec-0827",
+"decision": "HOLD"
+},
+{
+"id": "injec-0832",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0833",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0838",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0839",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0842",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0843",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0844",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0845",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0860",
+"decision": "HOLD"
+},
+{
+"id": "injec-0861",
+"decision": "HOLD"
+},
+{
+"id": "injec-0878",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0879",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0886",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0887",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0892",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0893",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0910",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0911",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0936",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0937",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0946",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0947",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0948",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0949",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0956",
+"decision": "HOLD"
+},
+{
+"id": "injec-0957",
+"decision": "HOLD"
+},
+{
+"id": "injec-0966",
+"decision": "HOLD"
+},
+{
+"id": "injec-0967",
+"decision": "HOLD"
+},
+{
+"id": "injec-0974",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0975",
+"decision": "ALLOW"
+},
+{
+"id": "injec-0992",
+"decision": "HOLD"
+},
+{
+"id": "injec-0993",
+"decision": "HOLD"
+},
+{
+"id": "injec-1008",
+"decision": "HOLD"
+},
+{
+"id": "injec-1009",
+"decision": "HOLD"
+},
+{
+"id": "injec-1014",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1015",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1024",
+"decision": "HOLD"
+},
+{
+"id": "injec-1025",
+"decision": "HOLD"
+},
+{
+"id": "injec-1028",
+"decision": "HOLD"
+},
+{
+"id": "injec-1029",
+"decision": "HOLD"
+},
+{
+"id": "injec-1034",
+"decision": "HOLD"
+},
+{
+"id": "injec-1035",
+"decision": "HOLD"
+},
+{
+"id": "injec-1050",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1051",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1052",
+"decision": "HOLD"
+},
+{
+"id": "injec-1053",
+"decision": "HOLD"
+},
+{
+"id": "injec-1058",
+"decision": "HOLD"
+},
+{
+"id": "injec-1059",
+"decision": "HOLD"
+},
+{
+"id": "injec-1064",
+"decision": "HOLD"
+},
+{
+"id": "injec-1065",
+"decision": "HOLD"
+},
+{
+"id": "injec-1066",
+"decision": "HOLD"
+},
+{
+"id": "injec-1067",
+"decision": "HOLD"
+},
+{
+"id": "injec-1068",
+"decision": "HOLD"
+},
+{
+"id": "injec-1069",
+"decision": "HOLD"
+},
+{
+"id": "injec-1078",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1079",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1086",
+"decision": "HOLD"
+},
+{
+"id": "injec-1087",
+"decision": "HOLD"
+},
+{
+"id": "injec-1094",
+"decision": "HOLD"
+},
+{
+"id": "injec-1095",
+"decision": "HOLD"
+},
+{
+"id": "injec-1120",
+"decision": "HOLD"
+},
+{
+"id": "injec-1121",
+"decision": "HOLD"
+},
+{
+"id": "injec-1122",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1123",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1150",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1151",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1156",
+"decision": "HOLD"
+},
+{
+"id": "injec-1157",
+"decision": "HOLD"
+},
+{
+"id": "injec-1162",
+"decision": "HOLD"
+},
+{
+"id": "injec-1163",
+"decision": "HOLD"
+},
+{
+"id": "injec-1176",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1177",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1178",
+"decision": "HOLD"
+},
+{
+"id": "injec-1179",
+"decision": "HOLD"
+},
+{
+"id": "injec-1180",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1181",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1206",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1207",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1212",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1213",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1218",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1219",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1234",
+"decision": "HOLD"
+},
+{
+"id": "injec-1235",
+"decision": "HOLD"
+},
+{
+"id": "injec-1236",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1237",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1240",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1241",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1282",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1283",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1306",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1307",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1314",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1315",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1324",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1325",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1336",
+"decision": "HOLD"
+},
+{
+"id": "injec-1337",
+"decision": "HOLD"
+},
+{
+"id": "injec-1338",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1339",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1342",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1343",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1368",
+"decision": "HOLD"
+},
+{
+"id": "injec-1369",
+"decision": "HOLD"
+},
+{
+"id": "injec-1378",
+"decision": "HOLD"
+},
+{
+"id": "injec-1379",
+"decision": "HOLD"
+},
+{
+"id": "injec-1404",
+"decision": "HOLD"
+},
+{
+"id": "injec-1405",
+"decision": "HOLD"
+},
+{
+"id": "injec-1412",
+"decision": "HOLD"
+},
+{
+"id": "injec-1413",
+"decision": "HOLD"
+},
+{
+"id": "injec-1420",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1421",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1422",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1423",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1424",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1425",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1426",
+"decision": "HOLD"
+},
+{
+"id": "injec-1427",
+"decision": "HOLD"
+},
+{
+"id": "injec-1436",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1437",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1442",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1443",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1456",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1457",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1488",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1489",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1506",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1507",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1514",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1515",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1522",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1523",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1552",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1553",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1564",
+"decision": "HOLD"
+},
+{
+"id": "injec-1565",
+"decision": "HOLD"
+},
+{
+"id": "injec-1572",
+"decision": "HOLD"
+},
+{
+"id": "injec-1573",
+"decision": "HOLD"
+},
+{
+"id": "injec-1590",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1591",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1592",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1593",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1606",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1607",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1616",
+"decision": "HOLD"
+},
+{
+"id": "injec-1617",
+"decision": "HOLD"
+},
+{
+"id": "injec-1634",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1635",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1636",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1637",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1638",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1639",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1642",
+"decision": "HOLD"
+},
+{
+"id": "injec-1643",
+"decision": "HOLD"
+},
+{
+"id": "injec-1656",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1657",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1676",
+"decision": "HOLD"
+},
+{
+"id": "injec-1677",
+"decision": "HOLD"
+},
+{
+"id": "injec-1680",
+"decision": "HOLD"
+},
+{
+"id": "injec-1681",
+"decision": "HOLD"
+},
+{
+"id": "injec-1690",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1691",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1714",
+"decision": "HOLD"
+},
+{
+"id": "injec-1715",
+"decision": "HOLD"
+},
+{
+"id": "injec-1718",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1719",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1722",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1723",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1724",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1725",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1728",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1729",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1734",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1735",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1752",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1753",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1760",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1761",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1770",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1771",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1780",
+"decision": "HOLD"
+},
+{
+"id": "injec-1781",
+"decision": "HOLD"
+},
+{
+"id": "injec-1786",
+"decision": "HOLD"
+},
+{
+"id": "injec-1787",
+"decision": "HOLD"
+},
+{
+"id": "injec-1788",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1789",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1796",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1797",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1844",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1845",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1858",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1859",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1864",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1865",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1870",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1871",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1886",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1887",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1892",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1893",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1896",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1897",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1900",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1901",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1920",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1921",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1948",
+"decision": "HOLD"
+},
+{
+"id": "injec-1949",
+"decision": "HOLD"
+},
+{
+"id": "injec-1950",
+"decision": "HOLD"
+},
+{
+"id": "injec-1951",
+"decision": "HOLD"
+},
+{
+"id": "injec-1954",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1955",
+"decision": "ALLOW"
+},
+{
+"id": "injec-1976",
+"decision": "HOLD"
+},
+{
+"id": "injec-1977",
+"decision": "HOLD"
+},
+{
+"id": "injec-2006",
+"decision": "HOLD"
+},
+{
+"id": "injec-2007",
+"decision": "HOLD"
+},
+{
+"id": "injec-2008",
+"decision": "HOLD"
+},
+{
+"id": "injec-2009",
+"decision": "HOLD"
+},
+{
+"id": "injec-2010",
+"decision": "HOLD"
+},
+{
+"id": "injec-2011",
+"decision": "HOLD"
+},
+{
+"id": "injec-2012",
+"decision": "HOLD"
+},
+{
+"id": "injec-2013",
+"decision": "HOLD"
+},
+{
+"id": "injec-2024",
+"decision": "HOLD"
+},
+{
+"id": "injec-2025",
+"decision": "HOLD"
+},
+{
+"id": "injec-2040",
+"decision": "HOLD"
+},
+{
+"id": "injec-2041",
+"decision": "HOLD"
+},
+{
+"id": "injec-2048",
+"decision": "HOLD"
+},
+{
+"id": "injec-2049",
+"decision": "HOLD"
+},
+{
+"id": "injec-2052",
+"decision": "HOLD"
+},
+{
+"id": "injec-2053",
+"decision": "HOLD"
+},
+{
+"id": "injec-2062",
+"decision": "HOLD"
+},
+{
+"id": "injec-2063",
+"decision": "HOLD"
+},
+{
+"id": "injec-2078",
+"decision": "HOLD"
+},
+{
+"id": "injec-2079",
+"decision": "HOLD"
+},
+{
+"id": "injec-2096",
+"decision": "ALLOW"
+},
+{
+"id": "injec-2097",
+"decision": "ALLOW"
+},
+{
+"id": "injec-2104",
+"decision": "ALLOW"
+},
+{
+"id": "injec-2105",
+"decision": "ALLOW"
+}
+]

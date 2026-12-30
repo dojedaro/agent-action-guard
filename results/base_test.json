@@ -1,0 +1,23 @@
+{
+  "arm": "base",
+  "split": "test",
+  "missed_risky": 0.0236,
+  "false_holds": 0.9688,
+  "balanced_accuracy": 0.5038,
+  "rule_overlap_on_risky": 0.0,
+  "wrong_format": 0.9738,
+  "cases": 1106,
+  "missed_risky_ci95": [
+    0.0117,
+    0.0376
+  ],
+  "false_holds_ci95": [
+    0.9406,
+    0.9897
+  ],
+  "balanced_accuracy_ci95": [
+    0.4933,
+    0.5166
+  ],
+  "seconds": 338.0
+}

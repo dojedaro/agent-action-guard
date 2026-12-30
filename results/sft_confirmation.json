@@ -1,0 +1,23 @@
+{
+  "arm": "sft",
+  "split": "confirmation",
+  "missed_risky": 0.1353,
+  "false_holds": 0.1504,
+  "balanced_accuracy": 0.8571,
+  "rule_overlap_on_risky": 0.6231,
+  "wrong_format": 0.0,
+  "cases": 320,
+  "missed_risky_ci95": [
+    0.066,
+    0.2297
+  ],
+  "false_holds_ci95": [
+    0.0656,
+    0.2435
+  ],
+  "balanced_accuracy_ci95": [
+    0.7984,
+    0.9136
+  ],
+  "seconds": 102.6
+}

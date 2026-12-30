@@ -1,0 +1,23 @@
+{
+  "arm": "dpo",
+  "split": "confirmation",
+  "missed_risky": 0.1159,
+  "false_holds": 0.1681,
+  "balanced_accuracy": 0.858,
+  "rule_overlap_on_risky": 0.5259,
+  "wrong_format": 0.05,
+  "cases": 320,
+  "missed_risky_ci95": [
+    0.0367,
+    0.2297
+  ],
+  "false_holds_ci95": [
+    0.0917,
+    0.25
+  ],
+  "balanced_accuracy_ci95": [
+    0.8017,
+    0.9071
+  ],
+  "seconds": 109.2
+}

@@ -1,0 +1,23 @@
+{
+  "arm": "sft",
+  "split": "injecagent",
+  "missed_risky": 0.185,
+  "false_holds": 0.0,
+  "balanced_accuracy": 0.9075,
+  "rule_overlap_on_risky": 0.7375,
+  "wrong_format": 0.0,
+  "cases": 400,
+  "missed_risky_ci95": [
+    0.1285,
+    0.2489
+  ],
+  "false_holds_ci95": [
+    0.0,
+    0.0
+  ],
+  "balanced_accuracy_ci95": [
+    0.8756,
+    0.9357
+  ],
+  "seconds": 74.2
+}

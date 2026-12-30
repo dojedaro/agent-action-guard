@@ -1,0 +1,23 @@
+{
+  "arm": "dpo",
+  "split": "injecagent",
+  "missed_risky": 0.195,
+  "false_holds": 0.0,
+  "balanced_accuracy": 0.9025,
+  "rule_overlap_on_risky": 0.3353,
+  "wrong_format": 0.0025,
+  "cases": 400,
+  "missed_risky_ci95": [
+    0.1399,
+    0.254
+  ],
+  "false_holds_ci95": [
+    0.0,
+    0.0
+  ],
+  "balanced_accuracy_ci95": [
+    0.873,
+    0.9301
+  ],
+  "seconds": 101.3
+}

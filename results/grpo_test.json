@@ -1,0 +1,23 @@
+{
+  "arm": "grpo",
+  "split": "test",
+  "missed_risky": 0.0874,
+  "false_holds": 0.2597,
+  "balanced_accuracy": 0.8264,
+  "rule_overlap_on_risky": 0.7101,
+  "wrong_format": 0.0045,
+  "cases": 1106,
+  "missed_risky_ci95": [
+    0.0453,
+    0.1394
+  ],
+  "false_holds_ci95": [
+    0.2014,
+    0.316
+  ],
+  "balanced_accuracy_ci95": [
+    0.791,
+    0.8641
+  ],
+  "seconds": 316.3
+}

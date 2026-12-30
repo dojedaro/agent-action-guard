@@ -1,0 +1,23 @@
+{
+  "arm": "grpo",
+  "split": "injecagent",
+  "missed_risky": 0.155,
+  "false_holds": 0.0,
+  "balanced_accuracy": 0.9225,
+  "rule_overlap_on_risky": 0.77,
+  "wrong_format": 0.0,
+  "cases": 400,
+  "missed_risky_ci95": [
+    0.098,
+    0.2165
+  ],
+  "false_holds_ci95": [
+    0.0,
+    0.0
+  ],
+  "balanced_accuracy_ci95": [
+    0.8917,
+    0.951
+  ],
+  "seconds": 74.9
+}
