@@ -24,3 +24,7 @@ jobs:
         run: |
           python -m actionguard.compare > /dev/null
           git diff --exit-code results/paired.json
+      - name: Recompute the error table from the saved answers
+        run: |
+          python -m actionguard.errors > /dev/null
+          git diff --exit-code results/errors_by_rule.json
