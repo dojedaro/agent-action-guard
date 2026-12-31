@@ -125,6 +125,8 @@ Cases in one scenario family resemble each other, so the 95% intervals resample 
 
 ## Limits
 
+- The main dataset is synthetic. AI models wrote and labelled the cases, and no person settled the
+  labels for the 16 rules used here. Results on real agent logs may differ.
 - One model and one seed. A second seed could change the small gaps between SFT, DPO and GRPO.
 - The GRPO run was short: 200 steps, so it saw only part of the training prompts.
 - All four main splits come from the same source dataset, so other agents may look different.
