@@ -152,5 +152,3 @@ Every model answer behind the tables is in `results/`.
 - [coding-agent-tool-call-safety](https://huggingface.co/datasets/agentapprove/coding-agent-tool-call-safety),
   CC BY 4.0, Beno (2026), arXiv:2611.02155. Labels were mapped to allow or hold.
 - [InjecAgent](https://github.com/uiuc-kang-lab/InjecAgent), MIT license.
-
-The code was written with the help of an AI coding assistant.
